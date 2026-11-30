@@ -243,7 +243,7 @@
 		<td>Binaural Dummy Head</td>
 		<td>Binaural Microphone</td>
 		<td>2</td>
-		<td></td>
+		<td>✅</td>
 	</tr>
 	<tr>
 		<td>TSL Soundfield</td>
