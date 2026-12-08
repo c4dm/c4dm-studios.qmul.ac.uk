@@ -3,23 +3,23 @@
 # Studios
 
 <div class="studio-gallery">
-	<figure>
+	<figure tabindex=0>
 		<img alt="Performance Lab" src="/images/studios/performance-lab.jpeg" height="250" width="335">
-		<figcaption tabindex=0>
+		<figcaption>
 			<span>Performance Lab</span>
 			<span>9m × 8m</span>
 		</figcaption>
 	</figure>
-	<figure>
+	<figure tabindex=0>
 		<img  alt="Control Room" src="/images/studios/control-room.jpeg" height="250" width="335">
-		<figcaption tabindex=0>
+		<figcaption>
 			<span>Control Room</span>
 			<span>5m × 5m</span>
 		</figcaption>
 	</figure>
-	<figure>
+	<figure tabindex=0>
 		<img alt="Live Room" src="/images/studios/live-room.jpeg" height="250" width="335">
-		<figcaption tabindex=0>
+		<figcaption>
 			<span>Live Room</span>
 			<span>6m × 5m</span>
 		</figcaption>
