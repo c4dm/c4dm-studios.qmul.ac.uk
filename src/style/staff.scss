@@ -24,8 +24,8 @@
 		align-self: flex-end;
 		font-size: small;
 
-		&:is(i) {
-			align-self: baseline;
+		&:is(p) {
+			align-self: flex-start;
 		}
 	}
 }

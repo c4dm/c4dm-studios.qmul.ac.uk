@@ -34,9 +34,9 @@ export const Staff = (): JSX.Element => (
 						{obj.name}
 					</a>
 				) : (
-					<p>{obj.name}</p>
+					<i>{obj.name}</i>
 				)}
-				<i>{obj.role}</i>
+				<p>{obj.role}</p>
 			</div>
 		)}
 		json={staff}
