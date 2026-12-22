@@ -17,7 +17,7 @@ export const Navi: FC<{ pages: string[] }> = ({ pages }) => {
 	// render dynamic content
 	return (
 		<nav>
-			<button aria-label='Navigation: C4DM Studios Homepage' className='logo' onClick={_homeButton} type='button'>
+			<button aria-label='C4DM Studios Homepage' className='logo' onClick={_homeButton} type='button'>
 				<div>
 					<p>C4DM</p>
 				</div>
