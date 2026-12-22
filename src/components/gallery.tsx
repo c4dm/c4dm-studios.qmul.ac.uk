@@ -58,7 +58,8 @@ const Image = ({ index }: { index: number }): JSX.Element | null => {
 					width={1000}
 				/>
 				<figcaption>
-					Image {index + 1} of {gallery.length}: {img_title}
+					{/* gallery images are to be named 00-name to allow for fixed ordering */}
+					Image {index + 1} of {gallery.length}: {img_title.slice(3)}
 				</figcaption>
 			</>
 		)
@@ -119,11 +120,16 @@ export const Gallery: FC = () => {
 
 	// event handlers
 	const _onArrow = (direction: -1 | 1): void => {
-		setSlideshow(false)
 		changeImage(direction)
+	}
+	const _onBlur = (): void => {
+		setSlideshow(true)
 	}
 	const _onContextMenu = (e: ReactMouseEvent<HTMLDivElement>): void => {
 		e.preventDefault()
+	}
+	const _onFocus = (): void => {
+		setSlideshow(false)
 	}
 	const self = useRef<HTMLDivElement>(null)
 	const _onKeyDown = (e: ReactKeyboardEvent<HTMLDivElement>): void => {
@@ -153,7 +159,9 @@ export const Gallery: FC = () => {
 			<div
 				aria-label='Gallery of Images from C4DM Studios'
 				className='gallery'
+				onBlur={_onBlur}
 				onContextMenu={_onContextMenu}
+				onFocus={_onFocus}
 				onKeyDown={_onKeyDown}
 				ref={self}
 				role='application'
