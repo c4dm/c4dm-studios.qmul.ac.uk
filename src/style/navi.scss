@@ -11,7 +11,9 @@ nav {
 	-webkit-user-select: none;
 
 	button {
+		min-height: 24px;
 		width: fit-content;
+		min-width: 24px;
 		outline: 0;
 		border: 0;
 		background: inherit;

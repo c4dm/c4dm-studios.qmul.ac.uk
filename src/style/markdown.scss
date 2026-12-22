@@ -27,6 +27,7 @@
 		outline: 0;
 		color: utils.$qm-compliment;
 		text-decoration: none;
+		font-style: italic;
 
 		@include utils.focus;
 
@@ -180,6 +181,7 @@
 
 	p {
 		margin-block: 10px;
+		line-height: 1.35;
 
 		&:has(img) {
 			margin-block: 20px;
