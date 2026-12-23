@@ -28,7 +28,6 @@ export const Navi: FC<{ pages: string[] }> = ({ pages }) => {
 			<div className='navi'>
 				{pages.slice(1).map((section) => (
 					<button
-						aria-label={`Navigation: ${section.slice(1, 2).toUpperCase()}${section.slice(2)}`}
 						key={section}
 						onClick={(): void => {
 							void navigate(section)
