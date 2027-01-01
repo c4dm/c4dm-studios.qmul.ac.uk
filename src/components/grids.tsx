@@ -9,24 +9,22 @@ import '../style/affiliations.scss'
 import '../style/staff.scss'
 
 // config
-import { type Affiliation, affiliations } from '../config/affiliations.ts'
+import { affiliations } from '../config/affiliations.ts'
 import { type C4DMEmployee, staff } from '../config/staff.ts'
 
 export const Affiliations = (): JSX.Element => (
 	<div className='home-affiliations'>
-		{affiliations.map(
-			(obj: Affiliation): JSX.Element => (
-				<a href={obj.link.href} key={obj.name} rel='noopener' target='_blank'>
-					<img alt={obj.name} height={100} src={obj.image} width={150} />
-				</a>
-			),
-		)}
+		{affiliations.map((obj) => (
+			<a href={obj.link.href} key={obj.name} rel='noopener' target='_blank'>
+				<img alt={obj.name} height={100} src={obj.image} width={150} />
+			</a>
+		))}
 	</div>
 )
 
 export const Staff = (): JSX.Element => (
-	<GridFromJSON
-		cell={(obj: C4DMEmployee, i: number): JSX.Element => (
+	<GridFromJSON<C4DMEmployee>
+		cell={(obj, i): JSX.Element => (
 			<div className='contact-staff' key={i}>
 				<img alt={obj.name} height={200} src={obj.image} width={200} />
 				{obj.link ? (

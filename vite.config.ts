@@ -15,7 +15,7 @@ import { compression } from 'vite-plugin-compression2'
 
 // globals
 const regex = {
-	compression_filetypes: /\.(?:js|map|mjs|json|css|svg)$/iu,
+	compression_filetypes: /\.(?:css|html|js|json)$/iu,
 	image_filetypes: /\.(?:jpg|jpeg|png|webp)$/iu,
 }
 
@@ -27,7 +27,7 @@ const galleryManifestPlugin = (): Plugin => ({
 			try {
 				const files = fs
 					.readdirSync(path.resolve('public/images/gallery'))
-					.filter((f: string): boolean => regex.image_filetypes.test(f))
+					.filter((f) => regex.image_filetypes.test(f))
 					.sort()
 				return `export default ${JSON.stringify(files)}`
 			} catch {
