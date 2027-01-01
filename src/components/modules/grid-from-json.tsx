@@ -65,7 +65,7 @@ export const GridFromJSON = <T,>({
 					.getComputedStyle(self.current.parentElement, null)
 					.getPropertyValue('padding-inline')
 					.split(' ')
-					.map((s) => Number.parseFloat(s))
+					.map((s): number => Number.parseFloat(s))
 				const parentWidth =
 					self.current.parentElement.getBoundingClientRect().width -
 					(padding_array[0] ?? 0) -

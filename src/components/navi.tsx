@@ -1,7 +1,7 @@
 // biome-ignore-all lint/performance/noJsxPropsBind : here prop bindings are used alongside Aray.map()
 
 // dependencies
-import type { FC } from 'react'
+import type { FC, JSX } from 'react'
 import { useNavigate } from 'react-router'
 
 // src
@@ -26,17 +26,19 @@ export const Navi: FC<{ pages: string[] }> = ({ pages }) => {
 				</div>
 			</button>
 			<div className='navi'>
-				{pages.slice(1).map((section) => (
-					<button
-						key={section}
-						onClick={(): void => {
-							void navigate(section)
-						}}
-						type='button'
-					>
-						<p>{`${section.slice(1, 2).toUpperCase()}${section.slice(2)}`}</p>
-					</button>
-				))}
+				{pages.slice(1).map(
+					(section): JSX.Element => (
+						<button
+							key={section}
+							onClick={(): void => {
+								void navigate(section)
+							}}
+							type='button'
+						>
+							<p>{`${section.slice(1, 2).toUpperCase()}${section.slice(2)}`}</p>
+						</button>
+					),
+				)}
 			</div>
 		</nav>
 	)
